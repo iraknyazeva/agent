@@ -5,3 +5,4 @@ langchain-mcp-adapters
 mcp[cli]
 python-dotenv
 pyyaml
+click
